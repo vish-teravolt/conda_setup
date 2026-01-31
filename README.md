@@ -58,8 +58,8 @@ We use **Miniconda**, a lightweight version of Anaconda.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/vish-teravolt/conda_setup.git
+cd conda_setup
 ```
 
 ---
